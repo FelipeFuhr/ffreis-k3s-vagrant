@@ -4,9 +4,3 @@ remotes:
     configs:
       - lefthook/base.yml
       - lefthook/actionlint.yml
-
-pre-push:
-  parallel: false
-  commands:
-    test:
-      run: make test
